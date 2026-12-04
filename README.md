@@ -1,4 +1,4 @@
-# CSC 120-01: Introduction to Computer Programming for Non-Majors
+# CSC 120: Introduction to Computer Programming for Non-Majors
 
 **Term:** Spring 2026 (3 Credits)  
 **Institution:** University of North Carolina at Greensboro (UNCG), Department of Computer Science  
