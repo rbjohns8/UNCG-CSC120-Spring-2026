@@ -1,0 +1,18 @@
+07:00 - System: Wake-up Mode Active
+07:05 - Door: Front Door Opened
+07:06 - Sensor: Kitchen Motion Detected
+07:10 - Appliance: Coffee Maker ON
+07:15 - Appliance: Toaster ON
+07:22 - Appliance: Coffee Maker OFF
+07:25 - Door: Front Door Closed
+08:30 - Sensor: Living Room Motion Detected
+09:00 - System: Energy Saving Mode Active
+12:30 - Appliance: Microwave ON
+12:35 - Appliance: Microwave OFF
+17:45 - Door: Front Door Opened
+17:46 - Sensor: Hallway Motion Detected
+18:00 - Appliance: Coffee Maker ON
+18:15 - Appliance: Coffee Maker OFF
+22:00 - System: Night Mode Active
+22:05 - Door: Front Door Closed
+22:10 - ERROR: Backyard Light Malfunction
